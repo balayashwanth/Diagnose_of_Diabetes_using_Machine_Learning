@@ -32,7 +32,7 @@ https://archive.ics.uci.edu/ml/datasets/Diabetes
 
 ----------------------------------------------------------------------
 
-# OUR Work: 
+# Work: 
 - First: Clean the Data.
   - Removed rows that contains the value zero in those features (Glucose, BP, Skin thickness,Insulin & BMI) as they can not be = 0
   - Split the data according to the outcome of 0s and 1s
@@ -43,8 +43,8 @@ https://archive.ics.uci.edu/ml/datasets/Diabetes
   - Apply pair plot, Pearson Correlation and heatmap for better understanding the relation between features.
 
 - Third: Apply the EDA (Exploratory Data Analysis) to explore data
-  - Here we decided to explore the data more 
-    - We calculated **The Nutritional status**
+  - Here I decided to explore the data more 
+    - I calculated **The Nutritional status**
     - Then calculated **The Interpretation of Glucose level**
     - Calculate the **Homeostatic Model Assessment for Insulin Resistance**
     - 
@@ -65,24 +65,24 @@ https://archive.ics.uci.edu/ml/datasets/Diabetes
       - Test set accuracy: **0.771**
   
   5.3- **Decision Tree Model:**
-    - First we found that the tree is overfitting the data so we need to apply pre-pruning to the tree
-    - We set the max_depth to 3 and then got the accuracy equals:
+    - First I found that the tree is overfitting the data so I need to apply pre-pruning to the tree
+    - I set the max_depth to 3 and then got the accuracy equals:
     - Accuracy on training set: **0.773**
     - Accuracy on test set: **0.740**
-    - Then we checked for the **"feature importance rates"** which tells us how important each feature is for the decision a tree makes.
+    - Then I checked for the **"feature importance rates"** which tells us how important each feature is for the decision a tree makes.
       - It is a number between 0 and 1 for each feature, where 0 means “not used at all” and 1 means “perfectly predicts the target.” The feature importances always sum to 1.
-      - We got that the feature **"Glucose"** is by far the most important feature.and then **"BMI"** is at second place
+      - I got that the feature **"Glucose"** is by far the most important feature.and then **"BMI"** is at second place
   
   5.4- **Random Forest Model:**
-    - We will apply a random forest consisting of **100 trees** on the diabetes dataset
-    - When we applyed the **"feature importance rate  got that the feature"** to the randome forest we got that the **"Glucose"** is by far the most important feature and then **"BMI"** is at second place, like we got from the Decision tree.
+    - I will apply a random forest consisting of **100 trees** on the diabetes dataset
+    - When I applyed the **"feature importance rate  got that the feature"** to the randome forest I got that the **"Glucose"** is by far the most important feature and then **"BMI"** is at second place, like I got from the Decision tree.
     - Accuracy on training set: **0.800**
     - Accuracy on test set: **0.755**
     - The result being that: **the random forest captures a much broader picture of the data than a single tree.**
 
 5.5- **Gradient Boosting Model:**
-  - We found that the model **overfit** the data as same as the decision tree does.
-    - *We will obtain 2 methods to reduce over fitting:*
+  - I found that the model **overfit** the data as same as the decision tree does.
+    - *I will obtain 2 methods to reduce over fitting:*
       1. By limiting the maximum depth:
         - Accuracy on training set: **0.804**
         - Accuracy on test set: **0.781**
@@ -96,8 +96,8 @@ https://archive.ics.uci.edu/ml/datasets/Diabetes
   - Accuracy on test set: **0.724**
 
 5.7- **Neural Networks Model:**
-- We rescaled the data then we got the accuracy:
+- I rescaled the data then I got the accuracy:
   - Accuracy on training set: **0.823**
   - Accuracy on test set: **0.802**
 
-### Finally we got that the Multiple Neural Networks(MLP) optained the highest accuracy
+### Finally I got that the Multiple Neural Networks(MLP) obtained the highest accuracy
